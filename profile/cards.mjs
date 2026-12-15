@@ -99,19 +99,31 @@ export function about(config, palette) {
   const prompts = ['Şu an geliştirdiğim proje', 'Bu hafta öğrendiğim konu', 'Geçen ay yayımladığım çalışma', 'Yazılıma başladığım yıl'];
   const dates = ['şimdi', 'bu hafta', 'geçen ay', 'başlangıç'];
   const kinds = ['feat', 'learn', 'release', 'init'];
-  const entries = prompts.map((prompt, index) => ({ message: `${kinds[index]}: ${prompt}`, date: dates[index], ...Object.fromEntries(Object.entries(config.about[index] ?? {}).filter(([, value]) => value)) }));
-  const card = createCard(1280, 286, 'Hakkımda · git log', palette, entries.map(({ message, date }) => `${message} · ${date}`).join('\n'));
-  heading(card, palette, 'hakkımda', 'git log --graph', 1280, config.about.some(({ message }) => !message) ? 'Doldurulacak alanlar' : '');
-  card.group('draw', 100, () => card.rect(55, 100, 3, 140, palette.accent, 1));
-  entries.forEach(({ message, date }, i) => {
-    const y = 105 + 46 * i;
+  const source = config.about.length ? config.about.slice(0, prompts.length) : prompts.map(() => ({}));
+  const entries = source.map(({ message, date }, i) => message?.trim()
+    ? { message: message.trim(), date }
+    : { message: `${kinds[i]}: ${prompts[i]}`, date: date || dates[i] });
+  let y = 103;
+  const rows = entries.map(({ message, date }, i) => {
+    const x = i ? 190 : 357;
+    const freeWidth = (date ? 1040 : 1240) - x;
+    const lines = wrap(message, Math.floor(freeWidth / 11.4), 3);
+    const baseline = y;
+    y += 50 + (lines.length - 1) * 26;
+    return { message, date, lines, x, baseline };
+  });
+  const description = entries.map(({ message, date }) => date ? `${message} · ${date}` : message).join('\n');
+  const card = createCard(1280, y - 8, 'Hakkımda · git log', palette, description);
+  heading(card, palette, 'hakkımda', 'git log --graph', 1280, source.some(({ message }) => !message?.trim()) ? 'Doldurulacak alanlar' : '');
+  card.group('draw', 100, () => card.rect(55, rows[0].baseline, 3, rows.at(-1).baseline - rows[0].baseline, palette.accent, 1));
+  rows.forEach(({ message, date, lines, x, baseline }, i) => {
     const hash = createHash('sha256').update(message).digest('hex').slice(0, 7);
     card.group('show', 160 + i * 190, () => {
-      card.rect(49, y - 9, 15, 15, i ? palette.accent : palette.card, 4, ` stroke="${palette.accent}" stroke-width="3"`);
-      card.text(hash, 90, y + 4, { size: 19, fill: palette.secondary });
-      if (i === 0) card.text('(HEAD → main)', 190, y + 4, { size: 19, fill: palette.accent });
-      card.text(shorten(message, i ? 73 : 59), i ? 190 : 357, y + 4, { size: 19 });
-      card.text(shorten(date, 18), 1230, y + 4, { size: 17, fill: palette.secondary, anchor: 'end' });
+      card.rect(49, baseline - 9, 15, 15, i ? palette.accent : palette.card, 4, ` stroke="${palette.accent}" stroke-width="3"`);
+      card.text(hash, 90, baseline + 4, { size: 19, fill: palette.secondary });
+      if (i === 0) card.text('(HEAD → main)', 190, baseline + 4, { size: 19, fill: palette.accent });
+      lines.forEach((line, j) => card.text(line, x, baseline + 4 + j * 26, { size: 19 }));
+      if (date) card.text(shorten(date, 18), 1230, baseline + 4, { size: 17, fill: palette.secondary, anchor: 'end' });
     });
   });
   return card;

@@ -5,10 +5,9 @@
   "location": "Gaziantep, Türkiye",
   "avatar": "avatar.jpg",
   "about": [
-    { "message": "", "date": "" },
-    { "message": "", "date": "" },
-    { "message": "", "date": "" },
-    { "message": "", "date": "" }
+    { "message": "Merhaba, ben Mehmet. 18 yaşındayım." },
+    { "message": "12 yaşımdan beri yazılım ve siber güvenlikle ilgileniyorum." },
+    { "message": "Hasan Kalyoncu Üniversitesinde siber güvenlik alanında birinci sınıf öğrencisiyim." }
   ],
   "stack": [
     { "name": "HTML", "level": 100 },

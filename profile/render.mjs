@@ -72,7 +72,7 @@ const contacts = [
 
 const rows = [
   [{ id: 'header', alt: `${config.name} · ${config.role} · ${config.location}`, draw: (p, light) => cards.header(config, p, portrait, light) }],
-  [{ id: 'about', alt: 'Hakkımda · git log', draw: (p) => cards.about(config, p) }],
+  [{ id: 'about', alt: config.about.map(({ message }) => message?.trim()).filter(Boolean).join(' ') || 'Hakkımda · git log', draw: (p) => cards.about(config, p) }],
   [{ id: 'stack', alt: 'Teknolojiler', draw: (p) => cards.stack(config, p) }],
   [
     { id: 'stats', alt: `GitHub istatistikleri${activity.sample ? ' · Sample data' : ''}`, draw: (p) => cards.stats(activity, p) },
