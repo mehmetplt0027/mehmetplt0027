@@ -13,9 +13,9 @@ const aliases = { html: 'html5', js: 'javascript', csharp: 'dotnet', 'c#': 'dotn
 const index = new Map(Object.values(icons).flatMap((icon) => [[icon.slug, icon], [icon.title.toLowerCase(), icon]]));
 const findIcon = (name) => index.get(aliases[name.toLowerCase()] ?? name.toLowerCase());
 
-function drawIcon(card, name, x, y, size, palette, fixedColor) {
+function drawIcon(card, name, x, y, size, palette) {
   const icon = findIcon(name);
-  const color = fixedColor ?? (icon ? `#${icon.hex}` : palette.accent);
+  const color = palette.accent;
   const scale = size / 24;
   const fallback = {
     LinkedIn: 'M7 9v11m0-15v.3M12 20V9m0 5c0-7 8-7 8 0v6',
@@ -43,6 +43,7 @@ const wrapWithPosition = (card, text, x, y, limit, lines, options) => {
 export function header(config, palette, portrait, light) {
   const title = `${config.name} · ${config.role} · ${config.location}`;
   const card = createCard(1280, 420, title, palette, portrait ? `40×40 kareden çizilmiş ${config.name} portresi` : 'Fotoğraf yer tutucu');
+  card.rect(32, 14, 393, 392, palette.surface, 16, ` stroke="${palette.border}"`);
   for (let y = 0; y < 40; y += 1) {
     for (let x = 0; x < 40; x += 1) {
       const px = 46 + x * 9.15;
@@ -81,11 +82,12 @@ export function header(config, palette, portrait, light) {
       if (mix(x, y) > 55) card.group('ghost', 7 * x + 11 * y, () => card.rect(px, py, size, size, palette.squares[1 + mix(y, x) % 3]));
       const row = letterX >= 0 && col < 5 ? glyphs[Math.floor(letterX / 6)]?.[y - 1] : 0;
       if (row & (16 >> col)) {
-        card.group('pop', 615 + x * 20 + y * 21, () => card.rect(px, py, size, size, '#E1141A'));
-        card.group('sweep', 20 * x, () => card.rect(px, py, size, size, palette.text));
+        card.group('pop', 615 + x * 20 + y * 21, () => card.rect(px, py, size, size, palette.accent));
+        card.group('sweep', 20 * x, () => card.rect(px, py, size, size, light ? '#777777' : '#FFFFFF'));
       }
     }
   }
+  card.rect(left, 302, 715, 1, palette.border, 0);
   const lines = wrapWithPosition(card, config.role, left, 324, 52, 2, { size: 24 });
   const locationY = 354 + (lines - 1) * 27;
   card.rect(left + 1, locationY - 10, 10, 10, palette.accent, 2);
@@ -119,7 +121,7 @@ export function stack(config, palette) {
   const tools = (config.stack.length ? config.stack : exampleStack).slice(0, 16)
     .map((tool) => typeof tool === 'string' ? { name: tool, level: null } : tool);
   const hasLevels = tools.some(({ level }) => level != null);
-  const tileHeight = hasLevels ? 148 : 123;
+  const tileHeight = hasLevels ? 141 : 113;
   const rowPitch = tileHeight + 11;
   const height = Math.ceil(tools.length / 8) * rowPitch + 95;
   const detail = tools.map(({ name, level }) => level == null ? name : `${name} %${level}`).join(', ');
@@ -132,19 +134,18 @@ export function stack(config, palette) {
     const x = 40 + (i % 8) * 151;
     const y = 76 + Math.floor(i / 8) * rowPitch;
     card.group('flip', 120 + i * 78, () => {
-      card.rect(x, y, 143, tileHeight, palette.squares[0], 11, ` stroke="${palette.border}"`);
-      const iconColor = findIcon(name)?.hex;
-      const fallbackColor = /^(javascript|html|css|c#|nginx|nodedotjs|node\.js|php|mysql|linux)$/i.test(name) ? palette.accent : palette.text;
-      const color = iconColor && !/^(000000|ffffff)$/i.test(iconColor) && iconColor.slice(0, 2) !== '00' ? `#${iconColor}` : fallbackColor;
-      drawIcon(card, name, x + 51, y + 19, 41, palette, color);
-      card.text(shorten(name, 15), x + 71.5, y + (hasLevels ? 85 : 95), { size: 17, anchor: 'middle' });
+      card.rect(x, y, 143, tileHeight, palette.surface, 13, ` stroke="${palette.border}"`);
+      card.rect(x + 14, y + 14, 49, 49, palette.squares[0], 11);
+      drawIcon(card, name, x + 25, y + 25, 27, palette);
+      card.text(shorten(name, 13), x + 14, y + 91, { size: 17 });
       if (level == null) return;
-      card.text(`%${level}`, x + 71.5, y + 110, { size: 18, anchor: 'middle', fill: palette.accent });
+      card.rect(x + 72, y + 25, 57, 27, palette.squares[0], 7);
+      card.text(`%${level}`, x + 100.5, y + 44, { size: 17, anchor: 'middle', fill: palette.accent });
       for (let step = 0; step < 10; step += 1) {
-        const left = x + 19 + step * 11;
-        card.rect(left, y + 123, 6, 6, palette.border, 1);
+        const left = x + 14 + step * 12;
+        card.rect(left, y + 112, 7, 7, palette.border, 1);
         const fill = Math.min(1, (level - step * 10) / 10);
-        if (fill > 0) card.rect(left, y + 123, 6 * fill, 6, palette.accent, 1);
+        if (fill > 0) card.rect(left, y + 112, 7 * fill, 7, palette.accent, 1);
       }
     });
   });
@@ -177,11 +178,9 @@ export function stats(activity, palette) {
   return card;
 }
 
-export function languages(activity, palette, light) {
+export function languages(activity, palette) {
   const shares = languagePercentages(activity.languages);
-  const colors = light
-    ? ['#9A0B10', '#E1141A', '#E67063', '#A95350', '#ECB0A5', '#6C4140']
-    : ['#FF5A5E', '#E1141A', '#FFAA9C', '#9A1218', '#CA615F', '#C4A6A1'];
+  const colors = palette.languages;
   const card = createCard(630, 360, 'Programlama dilleri', palette, `${sampleFlag(activity)} ${shares.map(({ name, percent }) => `${name}: %${percent}`).join(', ')}`);
   heading(card, palette, 'diller', 'kod dağılımı', 630, sampleFlag(activity));
   const squares = shares.flatMap(({ percent }, i) => Array.from({ length: percent }, () => colors[i]));
@@ -288,8 +287,9 @@ export function project(item, i, palette) {
 export function link(name, href, palette) {
   const card = createCard(290, 78, `${name}${href ? '' : ' · bağlantı eklenecek'}`, palette);
   card.group('flip', 70, () => {
-    drawIcon(card, name, 22, 25, 27, palette, palette.accent);
-    card.text(name, 64, 47, { size: 22, fill: href ? palette.text : palette.secondary });
+    card.rect(15, 15, 48, 48, palette.squares[0], 12);
+    drawIcon(card, name, 26, 26, 26, palette);
+    card.text(name, 77, 47, { size: 22, fill: href ? palette.text : palette.secondary });
     card.text(href ? '↗' : '·', 261, 47, { anchor: 'end', size: 23, fill: palette.accent });
   });
   return card;

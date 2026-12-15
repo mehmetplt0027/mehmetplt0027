@@ -17,12 +17,12 @@ text{font-family:JetBrains,'Courier New',monospace}
 @keyframes sweep{0%,18%,29%,100%{opacity:0}21%,25%{opacity:.37}}
 @media (prefers-reduced-motion:reduce){.profile-card *{animation:none!important}}
 </style>
-<rect x="1" y="1" width="628" height="205" rx="23" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
-<rect x="35" y="33" width="15" height="15" rx="3" fill="#FF5A5E"/>
-<text x="67" y="48" font-size="25" fill="#FBF3EC" text-anchor="start" letter-spacing="0">Proje 01</text>
-<text x="36" y="92" font-size="20" fill="#A98F8B" text-anchor="start" letter-spacing="0">Repo bağlantısı ve açıklaması eklenecek.</text>
+<rect x="1" y="1" width="628" height="205" rx="23" fill="#121212" stroke="#303030" stroke-width="2"/>
+<rect x="35" y="33" width="15" height="15" rx="3" fill="#E6E6E6"/>
+<text x="67" y="48" font-size="25" fill="#FAFAFA" text-anchor="start" letter-spacing="0">Proje 01</text>
+<text x="36" y="92" font-size="20" fill="#B3B3B3" text-anchor="start" letter-spacing="0">Repo bağlantısı ve açıklaması eklenecek.</text>
 <g class="show" style="--delay:190ms">
-<rect x="37" y="153" width="12" height="12" rx="6" fill="#FF5A5E"/>
-<text x="57" y="164" font-size="17" fill="#FBF3EC" text-anchor="start" letter-spacing="0">Dil eklenecek</text>
+<rect x="37" y="153" width="12" height="12" rx="6" fill="#E6E6E6"/>
+<text x="57" y="164" font-size="17" fill="#FAFAFA" text-anchor="start" letter-spacing="0">Dil eklenecek</text>
 </g>
 </svg>

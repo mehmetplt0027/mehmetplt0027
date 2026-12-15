@@ -4,14 +4,16 @@ import subsetFont from 'subset-font';
 
 export const themes = {
   light: {
-    card: '#FBF3EC', border: '#EAD3CC', text: '#1E0B0C', secondary: '#7A5E5A', accent: '#9A0B10',
-    squares: ['#F1E2DD', '#F7C6BF', '#F08A80', '#E1141A', '#9A0B10'],
-    portrait: ['#F7C6BF', '#F5ABA3', '#F08A80', '#EC625C', '#E93D3B', '#E1141A', '#9A0B10'],
+    card: '#FAFAFA', surface: '#FFFFFF', border: '#DADADA', text: '#171717', secondary: '#565656', accent: '#262626',
+    squares: ['#EDEDED', '#D4D4D4', '#A3A3A3', '#666666', '#262626'],
+    portrait: ['#E0E0E0', '#C2C2C2', '#A4A4A4', '#858585', '#616161', '#3D3D3D', '#202020'],
+    languages: ['#262626', '#535353', '#777777', '#969696', '#B4B4B4', '#D2D2D2'],
   },
   dark: {
-    card: '#140A0B', border: '#2E1A1C', text: '#FBF3EC', secondary: '#A98F8B', accent: '#FF5A5E',
-    squares: ['#24100F', '#5A0D12', '#9A1218', '#E1141A', '#FF5A5E'],
-    portrait: ['#5A0D12', '#7A1015', '#9A1218', '#BB161B', '#E1141A', '#F5373D', '#FF5A5E'],
+    card: '#121212', surface: '#1B1B1B', border: '#303030', text: '#FAFAFA', secondary: '#B3B3B3', accent: '#E6E6E6',
+    squares: ['#202020', '#404040', '#737373', '#A8A8A8', '#ECECEC'],
+    portrait: ['#393939', '#505050', '#717171', '#939393', '#B3B3B3', '#D2D2D2', '#F2F2F2'],
+    languages: ['#ECECEC', '#C8C8C8', '#A3A3A3', '#808080', '#606060', '#484848'],
   },
 };
 

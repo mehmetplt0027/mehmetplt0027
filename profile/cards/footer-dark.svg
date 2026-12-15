@@ -16,134 +16,134 @@ text{font-family:JetBrains,'Courier New',monospace}
 @keyframes sweep{0%,18%,29%,100%{opacity:0}21%,25%{opacity:.37}}
 @media (prefers-reduced-motion:reduce){.profile-card *{animation:none!important}}
 </style>
-<rect x="1" y="1" width="1278" height="127" rx="23" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
-<text x="42" y="47" font-size="23" fill="#FF5A5E" text-anchor="start" letter-spacing="0">$</text>
-<text x="70" y="47" font-size="23" fill="#FBF3EC" text-anchor="start" letter-spacing="0">git push origin main</text>
-<rect x="44" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="1" y="1" width="1278" height="127" rx="23" fill="#121212" stroke="#303030" stroke-width="2"/>
+<text x="42" y="47" font-size="23" fill="#E6E6E6" text-anchor="start" letter-spacing="0">$</text>
+<text x="70" y="47" font-size="23" fill="#FAFAFA" text-anchor="start" letter-spacing="0">git push origin main</text>
+<rect x="44" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:60ms">
-<rect x="44" y="72" width="17" height="17" rx="3" fill="#9A1218"/>
+<rect x="44" y="72" width="17" height="17" rx="3" fill="#737373"/>
 </g>
-<rect x="67" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="67" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:101ms">
-<rect x="67" y="72" width="17" height="17" rx="3" fill="#E1141A"/>
+<rect x="67" y="72" width="17" height="17" rx="3" fill="#A8A8A8"/>
 </g>
-<rect x="90" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="90" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:142ms">
-<rect x="90" y="72" width="17" height="17" rx="3" fill="#FF5A5E"/>
+<rect x="90" y="72" width="17" height="17" rx="3" fill="#ECECEC"/>
 </g>
-<rect x="113" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="113" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:183ms">
-<rect x="113" y="72" width="17" height="17" rx="3" fill="#9A1218"/>
+<rect x="113" y="72" width="17" height="17" rx="3" fill="#737373"/>
 </g>
-<rect x="136" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="136" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:224ms">
-<rect x="136" y="72" width="17" height="17" rx="3" fill="#E1141A"/>
+<rect x="136" y="72" width="17" height="17" rx="3" fill="#A8A8A8"/>
 </g>
-<rect x="159" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="159" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:265ms">
-<rect x="159" y="72" width="17" height="17" rx="3" fill="#FF5A5E"/>
+<rect x="159" y="72" width="17" height="17" rx="3" fill="#ECECEC"/>
 </g>
-<rect x="182" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="182" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:306ms">
-<rect x="182" y="72" width="17" height="17" rx="3" fill="#9A1218"/>
+<rect x="182" y="72" width="17" height="17" rx="3" fill="#737373"/>
 </g>
-<rect x="205" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="205" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:347ms">
-<rect x="205" y="72" width="17" height="17" rx="3" fill="#E1141A"/>
+<rect x="205" y="72" width="17" height="17" rx="3" fill="#A8A8A8"/>
 </g>
-<rect x="228" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="228" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:388ms">
-<rect x="228" y="72" width="17" height="17" rx="3" fill="#FF5A5E"/>
+<rect x="228" y="72" width="17" height="17" rx="3" fill="#ECECEC"/>
 </g>
-<rect x="251" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="251" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:429ms">
-<rect x="251" y="72" width="17" height="17" rx="3" fill="#9A1218"/>
+<rect x="251" y="72" width="17" height="17" rx="3" fill="#737373"/>
 </g>
-<rect x="274" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="274" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:470ms">
-<rect x="274" y="72" width="17" height="17" rx="3" fill="#E1141A"/>
+<rect x="274" y="72" width="17" height="17" rx="3" fill="#A8A8A8"/>
 </g>
-<rect x="297" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="297" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:511ms">
-<rect x="297" y="72" width="17" height="17" rx="3" fill="#FF5A5E"/>
+<rect x="297" y="72" width="17" height="17" rx="3" fill="#ECECEC"/>
 </g>
-<rect x="320" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="320" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:552ms">
-<rect x="320" y="72" width="17" height="17" rx="3" fill="#9A1218"/>
+<rect x="320" y="72" width="17" height="17" rx="3" fill="#737373"/>
 </g>
-<rect x="343" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="343" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:593ms">
-<rect x="343" y="72" width="17" height="17" rx="3" fill="#E1141A"/>
+<rect x="343" y="72" width="17" height="17" rx="3" fill="#A8A8A8"/>
 </g>
-<rect x="366" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="366" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:634ms">
-<rect x="366" y="72" width="17" height="17" rx="3" fill="#FF5A5E"/>
+<rect x="366" y="72" width="17" height="17" rx="3" fill="#ECECEC"/>
 </g>
-<rect x="389" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="389" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:675ms">
-<rect x="389" y="72" width="17" height="17" rx="3" fill="#9A1218"/>
+<rect x="389" y="72" width="17" height="17" rx="3" fill="#737373"/>
 </g>
-<rect x="412" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="412" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:716ms">
-<rect x="412" y="72" width="17" height="17" rx="3" fill="#E1141A"/>
+<rect x="412" y="72" width="17" height="17" rx="3" fill="#A8A8A8"/>
 </g>
-<rect x="435" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="435" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:757ms">
-<rect x="435" y="72" width="17" height="17" rx="3" fill="#FF5A5E"/>
+<rect x="435" y="72" width="17" height="17" rx="3" fill="#ECECEC"/>
 </g>
-<rect x="458" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="458" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:798ms">
-<rect x="458" y="72" width="17" height="17" rx="3" fill="#9A1218"/>
+<rect x="458" y="72" width="17" height="17" rx="3" fill="#737373"/>
 </g>
-<rect x="481" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="481" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:839ms">
-<rect x="481" y="72" width="17" height="17" rx="3" fill="#E1141A"/>
+<rect x="481" y="72" width="17" height="17" rx="3" fill="#A8A8A8"/>
 </g>
-<rect x="504" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="504" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:880ms">
-<rect x="504" y="72" width="17" height="17" rx="3" fill="#FF5A5E"/>
+<rect x="504" y="72" width="17" height="17" rx="3" fill="#ECECEC"/>
 </g>
-<rect x="527" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="527" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:921ms">
-<rect x="527" y="72" width="17" height="17" rx="3" fill="#9A1218"/>
+<rect x="527" y="72" width="17" height="17" rx="3" fill="#737373"/>
 </g>
-<rect x="550" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="550" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:962ms">
-<rect x="550" y="72" width="17" height="17" rx="3" fill="#E1141A"/>
+<rect x="550" y="72" width="17" height="17" rx="3" fill="#A8A8A8"/>
 </g>
-<rect x="573" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="573" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:1003ms">
-<rect x="573" y="72" width="17" height="17" rx="3" fill="#FF5A5E"/>
+<rect x="573" y="72" width="17" height="17" rx="3" fill="#ECECEC"/>
 </g>
-<rect x="596" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="596" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:1044ms">
-<rect x="596" y="72" width="17" height="17" rx="3" fill="#9A1218"/>
+<rect x="596" y="72" width="17" height="17" rx="3" fill="#737373"/>
 </g>
-<rect x="619" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="619" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:1085ms">
-<rect x="619" y="72" width="17" height="17" rx="3" fill="#E1141A"/>
+<rect x="619" y="72" width="17" height="17" rx="3" fill="#A8A8A8"/>
 </g>
-<rect x="642" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="642" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:1126ms">
-<rect x="642" y="72" width="17" height="17" rx="3" fill="#FF5A5E"/>
+<rect x="642" y="72" width="17" height="17" rx="3" fill="#ECECEC"/>
 </g>
-<rect x="665" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="665" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:1167ms">
-<rect x="665" y="72" width="17" height="17" rx="3" fill="#9A1218"/>
+<rect x="665" y="72" width="17" height="17" rx="3" fill="#737373"/>
 </g>
-<rect x="688" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="688" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:1208ms">
-<rect x="688" y="72" width="17" height="17" rx="3" fill="#E1141A"/>
+<rect x="688" y="72" width="17" height="17" rx="3" fill="#A8A8A8"/>
 </g>
-<rect x="711" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="711" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:1249ms">
-<rect x="711" y="72" width="17" height="17" rx="3" fill="#FF5A5E"/>
+<rect x="711" y="72" width="17" height="17" rx="3" fill="#ECECEC"/>
 </g>
-<rect x="734" y="72" width="17" height="17" rx="3" fill="#24100F"/>
+<rect x="734" y="72" width="17" height="17" rx="3" fill="#202020"/>
 <g class="pop" style="--delay:1290ms">
-<rect x="734" y="72" width="17" height="17" rx="3" fill="#9A1218"/>
+<rect x="734" y="72" width="17" height="17" rx="3" fill="#737373"/>
 </g>
 <g class="show" style="--delay:1350ms">
-<text x="1235" y="87" font-size="21" fill="#FF5A5E" text-anchor="end" letter-spacing="0">Everything up-to-date</text>
+<text x="1235" y="87" font-size="21" fill="#E6E6E6" text-anchor="end" letter-spacing="0">Everything up-to-date</text>
 </g>
 </svg>

@@ -22,7 +22,9 @@
     { "name": "NGINX", "level": 100 },
     { "name": "Docker", "level": 100 },
     { "name": "Linux", "level": 80 },
-    { "name": "React", "level": 60 }
+    { "name": "React", "level": 60 },
+    { "name": "Sass", "level": 70 },
+    { "name": "Bootstrap", "level": 60 }
   ],
   "projects": [
     { "name": "", "url": "", "description": "", "language": "", "tags": [] },

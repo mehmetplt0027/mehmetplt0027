@@ -76,7 +76,7 @@ const rows = [
   [{ id: 'stack', alt: 'Teknolojiler', draw: (p) => cards.stack(config, p) }],
   [
     { id: 'stats', alt: `GitHub istatistikleri${activity.sample ? ' · Sample data' : ''}`, draw: (p) => cards.stats(activity, p) },
-    { id: 'languages', alt: `Kod dili dağılımı${activity.sample ? ' · Sample data' : ''}`, draw: (p, light) => cards.languages(activity, p, light) },
+    { id: 'languages', alt: `Kod dili dağılımı${activity.sample ? ' · Sample data' : ''}`, draw: (p) => cards.languages(activity, p) },
   ],
   [{ id: 'streak', alt: `Katkı takvimi ve seriler${activity.sample ? ' · Sample data' : ''}`, draw: (p) => cards.streak(activity, p) }],
   [{ id: 'projects', alt: 'Projeler', draw: (p) => cards.projectHeading(p, projects.filter(({ url }) => url).length) }],

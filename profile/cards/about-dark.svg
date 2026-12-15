@@ -20,37 +20,37 @@ text{font-family:JetBrains,'Courier New',monospace}
 @keyframes sweep{0%,18%,29%,100%{opacity:0}21%,25%{opacity:.37}}
 @media (prefers-reduced-motion:reduce){.profile-card *{animation:none!important}}
 </style>
-<rect x="1" y="1" width="1278" height="284" rx="23" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
-<rect x="40" y="33" width="12" height="12" rx="2" fill="#FF5A5E"/>
-<text x="64" y="46" font-size="24" fill="#FBF3EC" text-anchor="start" letter-spacing="0">hakkımda</text>
-<text x="194.2" y="45" font-size="16" fill="#A98F8B" text-anchor="start" letter-spacing="0">git log --graph</text>
-<text x="1240" y="45" font-size="16" fill="#A98F8B" text-anchor="end" letter-spacing="0">Doldurulacak alanlar</text>
+<rect x="1" y="1" width="1278" height="284" rx="23" fill="#121212" stroke="#303030" stroke-width="2"/>
+<rect x="40" y="33" width="12" height="12" rx="2" fill="#E6E6E6"/>
+<text x="64" y="46" font-size="24" fill="#FAFAFA" text-anchor="start" letter-spacing="0">hakkımda</text>
+<text x="194.2" y="45" font-size="16" fill="#B3B3B3" text-anchor="start" letter-spacing="0">git log --graph</text>
+<text x="1240" y="45" font-size="16" fill="#B3B3B3" text-anchor="end" letter-spacing="0">Doldurulacak alanlar</text>
 <g class="draw" style="--delay:100ms">
-<rect x="55" y="100" width="3" height="140" rx="1" fill="#FF5A5E"/>
+<rect x="55" y="100" width="3" height="140" rx="1" fill="#E6E6E6"/>
 </g>
 <g class="show" style="--delay:160ms">
-<rect x="49" y="96" width="15" height="15" rx="4" fill="#140A0B" stroke="#FF5A5E" stroke-width="3"/>
-<text x="90" y="109" font-size="19" fill="#A98F8B" text-anchor="start" letter-spacing="0">e8614cc</text>
-<text x="190" y="109" font-size="19" fill="#FF5A5E" text-anchor="start" letter-spacing="0">(HEAD → main)</text>
-<text x="357" y="109" font-size="19" fill="#FBF3EC" text-anchor="start" letter-spacing="0">feat: Şu an geliştirdiğim proje</text>
-<text x="1230" y="109" font-size="17" fill="#A98F8B" text-anchor="end" letter-spacing="0">şimdi</text>
+<rect x="49" y="96" width="15" height="15" rx="4" fill="#121212" stroke="#E6E6E6" stroke-width="3"/>
+<text x="90" y="109" font-size="19" fill="#B3B3B3" text-anchor="start" letter-spacing="0">e8614cc</text>
+<text x="190" y="109" font-size="19" fill="#E6E6E6" text-anchor="start" letter-spacing="0">(HEAD → main)</text>
+<text x="357" y="109" font-size="19" fill="#FAFAFA" text-anchor="start" letter-spacing="0">feat: Şu an geliştirdiğim proje</text>
+<text x="1230" y="109" font-size="17" fill="#B3B3B3" text-anchor="end" letter-spacing="0">şimdi</text>
 </g>
 <g class="show" style="--delay:350ms">
-<rect x="49" y="142" width="15" height="15" rx="4" fill="#FF5A5E" stroke="#FF5A5E" stroke-width="3"/>
-<text x="90" y="155" font-size="19" fill="#A98F8B" text-anchor="start" letter-spacing="0">9726270</text>
-<text x="190" y="155" font-size="19" fill="#FBF3EC" text-anchor="start" letter-spacing="0">learn: Bu hafta öğrendiğim konu</text>
-<text x="1230" y="155" font-size="17" fill="#A98F8B" text-anchor="end" letter-spacing="0">bu hafta</text>
+<rect x="49" y="142" width="15" height="15" rx="4" fill="#E6E6E6" stroke="#E6E6E6" stroke-width="3"/>
+<text x="90" y="155" font-size="19" fill="#B3B3B3" text-anchor="start" letter-spacing="0">9726270</text>
+<text x="190" y="155" font-size="19" fill="#FAFAFA" text-anchor="start" letter-spacing="0">learn: Bu hafta öğrendiğim konu</text>
+<text x="1230" y="155" font-size="17" fill="#B3B3B3" text-anchor="end" letter-spacing="0">bu hafta</text>
 </g>
 <g class="show" style="--delay:540ms">
-<rect x="49" y="188" width="15" height="15" rx="4" fill="#FF5A5E" stroke="#FF5A5E" stroke-width="3"/>
-<text x="90" y="201" font-size="19" fill="#A98F8B" text-anchor="start" letter-spacing="0">0a57ca3</text>
-<text x="190" y="201" font-size="19" fill="#FBF3EC" text-anchor="start" letter-spacing="0">release: Geçen ay yayımladığım çalışma</text>
-<text x="1230" y="201" font-size="17" fill="#A98F8B" text-anchor="end" letter-spacing="0">geçen ay</text>
+<rect x="49" y="188" width="15" height="15" rx="4" fill="#E6E6E6" stroke="#E6E6E6" stroke-width="3"/>
+<text x="90" y="201" font-size="19" fill="#B3B3B3" text-anchor="start" letter-spacing="0">0a57ca3</text>
+<text x="190" y="201" font-size="19" fill="#FAFAFA" text-anchor="start" letter-spacing="0">release: Geçen ay yayımladığım çalışma</text>
+<text x="1230" y="201" font-size="17" fill="#B3B3B3" text-anchor="end" letter-spacing="0">geçen ay</text>
 </g>
 <g class="show" style="--delay:730ms">
-<rect x="49" y="234" width="15" height="15" rx="4" fill="#FF5A5E" stroke="#FF5A5E" stroke-width="3"/>
-<text x="90" y="247" font-size="19" fill="#A98F8B" text-anchor="start" letter-spacing="0">2793633</text>
-<text x="190" y="247" font-size="19" fill="#FBF3EC" text-anchor="start" letter-spacing="0">init: Yazılıma başladığım yıl</text>
-<text x="1230" y="247" font-size="17" fill="#A98F8B" text-anchor="end" letter-spacing="0">başlangıç</text>
+<rect x="49" y="234" width="15" height="15" rx="4" fill="#E6E6E6" stroke="#E6E6E6" stroke-width="3"/>
+<text x="90" y="247" font-size="19" fill="#B3B3B3" text-anchor="start" letter-spacing="0">2793633</text>
+<text x="190" y="247" font-size="19" fill="#FAFAFA" text-anchor="start" letter-spacing="0">init: Yazılıma başladığım yıl</text>
+<text x="1230" y="247" font-size="17" fill="#B3B3B3" text-anchor="end" letter-spacing="0">başlangıç</text>
 </g>
 </svg>
