@@ -5,9 +5,10 @@
   "location": "Gaziantep, Türkiye",
   "avatar": "avatar.jpg",
   "about": [
-    { "message": "Merhaba, ben Mehmet. 18 yaşındayım." },
-    { "message": "12 yaşımdan beri yazılım ve siber güvenlikle ilgileniyorum." },
-    { "message": "Hasan Kalyoncu Üniversitesinde siber güvenlik alanında birinci sınıf öğrencisiyim." }
+    { "message": "Merhaba, ben Mehmet. 18 yaşındayım ve Gaziantep’te yaşıyorum." },
+    { "message": "12 yaşımdan beri yazılım ve siber güvenlikle ilgileniyorum. Özellikle web geliştirmeye odaklanıyorum." },
+    { "message": "Hasan Kalyoncu Üniversitesinde siber güvenlik alanında birinci sınıf öğrencisiyim." },
+    { "message": "Amacım, güvenliği en baştan düşünerek kullanışlı web uygulamaları geliştirmek." }
   ],
   "stack": [
     { "name": "HTML", "level": 100 },

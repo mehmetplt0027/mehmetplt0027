@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img width="100%" alt="Merhaba, ben Mehmet. 18 yaşındayım. 12 yaşımdan beri yazılım ve siber güvenlikle ilgileniyorum. Hasan Kalyoncu Üniversitesinde siber güvenlik alanında birinci sınıf öğrencisiyim." src="profile/cards/about-dark.svg"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img width="100%" alt="Merhaba, ben Mehmet. 18 yaşındayım ve Gaziantep’te yaşıyorum. 12 yaşımdan beri yazılım ve siber güvenlikle ilgileniyorum. Özellikle web geliştirmeye odaklanıyorum. Hasan Kalyoncu Üniversitesinde siber güvenlik alanında birinci sınıf öğrencisiyim. Amacım, güvenliği en baştan düşünerek kullanışlı web uygulamaları geliştirmek." src="profile/cards/about-dark.svg"></picture>
 </p>
 
 <p align="center">
