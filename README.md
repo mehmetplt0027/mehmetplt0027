@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img width="49%" alt="GitHub istatistikleri · Sample data" src="profile/cards/stats-dark.svg"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img width="49%" alt="Kod dili dağılımı · Sample data" src="profile/cards/languages-dark.svg"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img width="49%" alt="GitHub istatistikleri" src="profile/cards/stats-dark.svg"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img width="49%" alt="Kod dili dağılımı" src="profile/cards/languages-dark.svg"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img width="100%" alt="Katkı takvimi ve seriler · Sample data" src="profile/cards/streak-dark.svg"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img width="100%" alt="Katkı takvimi ve seriler" src="profile/cards/streak-dark.svg"></picture>
 </p>
 
 <p align="center">
