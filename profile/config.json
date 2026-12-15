@@ -1,0 +1,39 @@
+{
+  "username": "mehmetplt0027",
+  "name": "Mehmet",
+  "role": "Full Stack Web Developer & Cyber Security",
+  "location": "Gaziantep, Türkiye",
+  "avatar": "avatar.jpg",
+  "about": [
+    { "message": "", "date": "" },
+    { "message": "", "date": "" },
+    { "message": "", "date": "" },
+    { "message": "", "date": "" }
+  ],
+  "stack": [
+    { "name": "HTML", "level": 100 },
+    { "name": "CSS", "level": 100 },
+    { "name": "JavaScript", "level": 70 },
+    { "name": "PHP", "level": 70 },
+    { "name": "C#", "level": 40 },
+    { "name": "C", "level": 50 },
+    { "name": "Node.js", "level": 100 },
+    { "name": "MySQL", "level": 100 },
+    { "name": "NGINX", "level": 100 },
+    { "name": "Docker", "level": 100 },
+    { "name": "Linux", "level": 80 },
+    { "name": "React", "level": 60 }
+  ],
+  "projects": [
+    { "name": "", "url": "", "description": "", "language": "", "tags": [] },
+    { "name": "", "url": "", "description": "", "language": "", "tags": [] },
+    { "name": "", "url": "", "description": "", "language": "", "tags": [] },
+    { "name": "", "url": "", "description": "", "language": "", "tags": [] }
+  ],
+  "links": {
+    "instagram": "https://www.instagram.com/mehmetplt_0027/",
+    "github": "https://github.com/mehmetplt0027",
+    "linkedin": "https://www.linkedin.com/in/mehmet-polat-1b39362b6/",
+    "email": ""
+  }
+}

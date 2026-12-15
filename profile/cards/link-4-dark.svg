@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="profile-card" width="290" height="78" viewBox="0 0 290 78" role="img">
+<title>E-posta · bağlantı eklenecek</title>
+<style>
+@font-face{font-family:JetBrains;src:url(data:font/woff2;base64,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) format('woff2');unicode-range:U+20,U+2d,U+45,U+61,U+6f,U+70,U+73,U+74,U+b7}
+
+text{font-family:JetBrains,'Courier New',monospace}
+.pop,.flip,.drop,.draw,.show,.ghost,.sweep{transform-box:fill-box;transform-origin:center;animation-duration:12s;animation-delay:var(--delay,0ms);animation-iteration-count:infinite;animation-fill-mode:backwards}
+.pop{animation-name:pop}.flip{animation-name:flip}.drop{animation-name:drop}.draw{animation-name:draw;transform-origin:top}.show{animation-name:show}
+.ghost{opacity:0;animation-name:ghost}.sweep{opacity:0;animation-name:sweep}
+@keyframes pop{0%,100%{opacity:0;transform:scale(.65)}8%,88%{opacity:1;transform:scale(1)}95%{opacity:0;transform:scale(.9)}}
+@keyframes flip{0%,100%{opacity:0;transform:scaleX(.1)}8%,88%{opacity:1;transform:scaleX(1)}95%{opacity:0;transform:scaleX(.65)}}
+@keyframes drop{0%,100%{opacity:0;transform:translateY(-16px)}8%,88%{opacity:1;transform:translateY(0)}95%{opacity:0}}
+@keyframes draw{0%,100%{opacity:0;transform:scaleY(0)}13%,88%{opacity:1;transform:scaleY(1)}95%{opacity:0;transform:scaleY(1)}}
+@keyframes show{0%,100%{opacity:0}8%,88%{opacity:1}95%{opacity:0}}
+@keyframes ghost{0%,13%,100%{opacity:0}2%,7%{opacity:.7}}
+@keyframes sweep{0%,18%,29%,100%{opacity:0}21%,25%{opacity:.37}}
+@media (prefers-reduced-motion:reduce){.profile-card *{animation:none!important}}
+</style>
+<rect x="1" y="1" width="288" height="76" rx="23" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<g class="flip" style="--delay:70ms">
+<g transform="translate(22 25) scale(1.125)"><path d="M3 5h18v14H3z M3 6l9 7 9-7" stroke="#FF5A5E" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="64" y="47" font-size="22" fill="#A98F8B" text-anchor="start" letter-spacing="0">E-posta</text>
+<text x="261" y="47" font-size="23" fill="#FF5A5E" text-anchor="end" letter-spacing="0">·</text>
+</g>
+</svg>
